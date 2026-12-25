@@ -1,0 +1,6 @@
+{
+  "name": "GRE4KA RP",
+  "description": "Open-world Stylized Urban 3D multiplayer RolePlay game with city districts, jobs, vehicles, banking, real estate, organizations, inventory, smartphone, and server-authoritative WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
